@@ -1,6 +1,7 @@
 import React from "react";
 import fiImg from "../../assets/fi_2111432.png";
 import navImg from "../../assets/logo - Copy.png";
+import { Link } from "react-router";
 
 const Navbar = () => {
   return (
@@ -44,7 +45,7 @@ const Navbar = () => {
           <img src={navImg} alt="logo" className="h-10 w-10 " />
         </div>
 
-        <a className="btn btn-ghost text-xl">HERO.IO</a>
+        <Link to="/" className="btn btn-ghost text-xl"> HERO.IO</Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">

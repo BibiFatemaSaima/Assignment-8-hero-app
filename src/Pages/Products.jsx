@@ -1,6 +1,6 @@
 import React from 'react';
 
-const ProductsDetails = () => {
+const Products = () => {
     return (
         <div>
             
@@ -8,4 +8,4 @@ const ProductsDetails = () => {
     );
 };
 
-export default ProductsDetails;
+export default Products;

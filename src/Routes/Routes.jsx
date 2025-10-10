@@ -9,12 +9,18 @@ const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayout />,
-    errorElement: <ErrorPage/>,
+    errorElement: <ErrorPage />,
     children: [
       {
-        index: true,
-       Component: Home,
+        path: "/",
+        Component: Home,
       },
+      {
+        index: true,
+        Component: Home,
+        loader: () => fetch("/cards.json"),
+      },
+
       {
         path: "/appcards",
         element: <Appcards />,
