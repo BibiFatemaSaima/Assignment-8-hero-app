@@ -4,6 +4,8 @@ import CardImg2 from "../../assets/fi_1828884.png";
 import { Link } from "react-router";
 
 const ProductCard = ({ product }) => {
+  console.log(product);
+  
   const { image, title, ratingAvg, downloads } = product;
 
   return (

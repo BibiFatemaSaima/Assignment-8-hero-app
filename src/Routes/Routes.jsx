@@ -4,6 +4,7 @@ import MainLayout from "../Layouts/MainLayout";
 import Home from "../Pages/Home";
 import Appcards from "../Pages/Appcards";
 import ErrorPage from "../Pages/ErrorPage";
+import Apps from "../Pages/Apps";
 
 const router = createBrowserRouter([
   {
@@ -24,6 +25,10 @@ const router = createBrowserRouter([
       {
         path: "/appcards",
         element: <Appcards />,
+      },
+      {
+        path: "app",
+        Component: Apps,
       },
     ],
   },
