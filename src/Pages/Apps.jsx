@@ -1,11 +1,9 @@
 import React from "react";
+import useProducts from "../hooks/useProducts";
 
 const Apps = () => {
-  return (
-    <div>
-      <h2>apps</h2>
-    </div>
-  );
+  const {Products}= useProducts
+  return <div>Products:{Products.length}</div>
 };
 
 export default Apps;

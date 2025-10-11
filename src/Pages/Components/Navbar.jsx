@@ -30,14 +30,14 @@ const Navbar = () => {
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
             <li>
-              <a>Home</a>
+              <Link to='/' >Home</Link>
             </li>
             <li>
-              <a>Apps</a>
+              <Link to='/products'>Apps</Link>
             </li>
 
             <li>
-              <a>Installation</a>
+              <Link to='/installation'>Installation</Link>
             </li>
           </ul>
         </div>
@@ -45,29 +45,29 @@ const Navbar = () => {
           <img src={navImg} alt="logo" className="h-10 w-10 " />
         </div>
 
-        <Link to="/" className="btn btn-ghost text-xl"> HERO.IO</Link>
+        <Link to="/" className="btn btn-ghost text-3xl"> HERO.IO</Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
           <li>
-            <a>Home</a>
+            <Link to='/' >Home</Link>
           </li>
           <li>
-            <a>Apps</a>
+            <Link to='/products'>Apps</Link>
           </li>
 
           <li>
-            <a>Installation</a>
+            <Link to='/installation'>Installation</Link>
           </li>
         </ul>
       </div>
       <div className="navbar-end">
-        <a className="btn bg-gradient-to-tr from-[#632EE3] to-[#9F62F2] text-white text-center">
+        <Link to='/products' className="btn bg-gradient-to-tr from-[#632EE3] to-[#9F62F2] text-white text-center">
           <span>
             <img src={fiImg} alt="" />
           </span>
           Contribute
-        </a>
+        </Link>
       </div>
     </div>
   );

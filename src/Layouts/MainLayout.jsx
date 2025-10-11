@@ -8,7 +8,7 @@ const MainLayout = () => {
     <div>
       <Navbar></Navbar>
       <Banners></Banners>
-      <div className="">
+      <div className="max-w-screen-xl mx-auto w-full px-4 md:px-8 lg:px-12 py-4 md:py-8 lg:py-12 flex-1">
         <Outlet></Outlet>
       </div>
       <Footer></Footer>

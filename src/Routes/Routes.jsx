@@ -5,6 +5,8 @@ import Home from "../Pages/Home";
 import Appcards from "../Pages/Appcards";
 import ErrorPage from "../Pages/ErrorPage";
 import Apps from "../Pages/Apps";
+import Products from "../Pages/Products";
+import Installation from "../Pages/Installation";
 
 const router = createBrowserRouter([
   {
@@ -20,6 +22,14 @@ const router = createBrowserRouter([
         index: true,
         Component: Home,
         loader: () => fetch("/cards.json"),
+      },
+      {
+        path: '/products',
+        element:<Products/>,
+      },
+      {
+        path: '/installation',
+        element:<Installation/>,
       },
 
       {
