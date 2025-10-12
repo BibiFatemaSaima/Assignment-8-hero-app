@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router";
-import App from "../App";
+
 import MainLayout from "../Layouts/MainLayout";
 import Home from "../Pages/Home";
 import Appcards from "../Pages/Appcards";
@@ -28,7 +28,8 @@ const router = createBrowserRouter([
    
       {
         path: '/products',
-        element:<Products/>
+        element: <Products/>,
+         loader: () => fetch("/cards.json"),
       },
       {
         path: '/installation',

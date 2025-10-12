@@ -1,4 +1,4 @@
-import React from "react";
+
 // import { useLoaderData } from "react-router";
 import ProductCard from "./Components/ProductCard";
 import { Link } from "react-router";
@@ -9,7 +9,8 @@ const Home = () => {
   // const products = useLoaderData();
   // const slicedData = products.slice(0, 8);
   // const location = useLocation();
-  const { products, loading, error } = useProducts();
+ 
+  const  {products, loading, error}  = useProducts();
   if (loading) return <p>Loading</p>
   if (error)return <p>error loading products.</p>
   const slicedData = products.slice(0, 8);

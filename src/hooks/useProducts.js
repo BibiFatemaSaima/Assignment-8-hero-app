@@ -1,8 +1,8 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
 
-const useProducts = (fileName) => {
-  console.log(fileName);
+const useProducts = () => {
+  
   
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -10,13 +10,13 @@ const useProducts = (fileName) => {
 
   useEffect(() => {
     setLoading(true)
-    axios("/cards.json")
+    axios.get("/cards.json")
       .then((data) => setProducts(data.data))
       .catch((err) => setError(err))
       .finally(() => setLoading(false));
   }, []);
 
-  return { products, loading, error }
+  return  {products, loading, error} 
 }
 
 export default useProducts
