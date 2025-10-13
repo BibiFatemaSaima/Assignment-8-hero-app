@@ -9,6 +9,7 @@ import Apps from "../Pages/Apps";
 import Installation from "../Pages/Installation";
 
 import Products from "../Pages/Products";
+import ProductDetails from "../Pages/Components/ProductDetails";
 
 const router = createBrowserRouter([
   {
@@ -17,25 +18,28 @@ const router = createBrowserRouter([
     errorElement: <ErrorPage />,
     children: [
       {
-        path: "/",
-        Component: Home,
+        // path: "/",
+        // Component: Home,
       },
       {
         index: true,
         Component: Home,
-        loader: () => fetch("/cards.json"),
+     
       },
    
       {
         path: '/products',
         element: <Products/>,
-         loader: () => fetch("/cards.json"),
+       
       },
       {
         path: '/installation',
         element:<Installation/>,
       },
-
+      {
+        path: '/product/:title',
+ element:<ProductDetails/>,       
+      },
       {
         path: "/appcards",
         element: <Appcards />,

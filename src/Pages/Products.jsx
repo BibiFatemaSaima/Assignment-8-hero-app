@@ -4,14 +4,14 @@ import ProductCard from "./Components/ProductCard";
 
 const Products = () => {
   const { products } = useProducts();
-  const [search, setSearch] = useState('');
-  const term = search.trim() .toLocaleLowerCase();
+  const [search, setSearch] = useState("");
+  console.log(search);
+
+  const term = search.trim().toLowerCase();
   const searchedProducts = term
-    ? products.filter(product =>
-        product.name.toLocaleLowerCase().includes(term)
-      )
+    ? products.filter((product) => product.title.toLowerCase().includes(term))
     : products;
-  console.log(searchedProducts);
+
 
   return (
     <div>
