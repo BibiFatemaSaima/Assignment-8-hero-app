@@ -5,8 +5,8 @@ import { Link } from "react-router";
 
 const ProductCard = ({ product }) => {
   // console.log(product);
-  
-  const { image, title, ratingAvg, downloads } = product;
+
+  const { image, title, ratingAvg, downloads,id } = product;
 
   return (
     <Link>
@@ -21,9 +21,11 @@ const ProductCard = ({ product }) => {
         <h2 className="card-title">{title}</h2>
         <div className="card-body">
           <div className="flex justify-between">
-            <span className="bg-green-400 text-white p-1 rounded">
-              {downloads}
-            </span>
+            <Link to={`/product/${id}`}>
+              <span className="bg-green-400 text-white p-1 rounded">
+                {downloads}
+              </span>
+            </Link>
             <span className="bg-green-400 text-white p-1 rounded">
               {ratingAvg}
             </span>

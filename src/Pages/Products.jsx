@@ -9,7 +9,7 @@ const Products = () => {
 
   const term = search.trim().toLowerCase();
   const searchedProducts = term
-    ? products.filter((product) => product.title.toLowerCase().includes(term))
+    ? products.filter(product => product.title.toLowerCase().includes(term))
     : products;
 
 
@@ -19,7 +19,7 @@ const Products = () => {
         <h1 className="text-3xl font-semibold">
           All App{" "}
           <span className="text-sm text-gray-500">
-            ({products.length})found
+            ({searchedProducts.length})found
           </span>
         </h1>
         <label className="input ">

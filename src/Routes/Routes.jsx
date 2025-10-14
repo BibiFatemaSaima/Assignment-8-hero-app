@@ -24,21 +24,19 @@ const router = createBrowserRouter([
       {
         index: true,
         Component: Home,
-     
       },
-   
+
       {
-        path: '/products',
-        element: <Products/>,
-       
+        path: "/products",
+        element: <Products />,
       },
       {
-        path: '/installation',
-        element:<Installation/>,
+        path: "/installation",
+        element: <Installation />,
       },
       {
-        path: '/product/:title',
- element:<ProductDetails/>,       
+        path: "/product/:title",
+        element: <ProductDetails />,
       },
       {
         path: "/appcards",
